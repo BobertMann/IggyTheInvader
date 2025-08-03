@@ -7,10 +7,30 @@
   <script src="script.js" defer></script>
 </head>
 <body  style="z-index: 100;">
+  <audio id="backgroundMusic" src="audio/musique.mp3" loop ></audio>
+  <audio id="winSound" src="audio/win.mp3" preload="auto"></audio>
+  <audio id="loseSound" src="audio/lose.mp3" preload="auto"></audio>
+
+
   <h1>Its igging time</h1>
-  <p>Cut Antennas: <span id="counter">0</span></p>
-  <button id="buttonPrefab" style = "display:  none;" onclick = "taieAntena(this)"></button>
+  <div id = "iggyProgressBarOutline" class = "progressBarOutline">
+    <div id = "iggyProgressBar" class = "progressBar"></div>
+  </div>
+
+  <div id = "playerProgressBarOutline" class = "progressBarOutline">
+    <div id = "playerProgressBar" class = "progressBar"></div>
+  </div>
+
+  <button id="antennaPrefab" class = "antenna" style = "display:  none;" onclick = "taieAntena(this)"></button>
   <div class = "Iggy" id = "IGGY"></div>
+  <div id = "genericPopUp" class = "hidden">
+    <div id = "genericPopUpContent">
+      <h2 id = "genericPopUpTitle"></h2>
+      <p id = "genericPopUpMessage">
+      </p>
+      <button id = "genericPopUpCloseButton">&times;</button>
+    </div>
+  </div>
 </body>
 
 </html>
